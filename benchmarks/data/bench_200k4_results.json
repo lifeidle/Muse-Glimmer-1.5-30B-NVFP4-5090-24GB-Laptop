@@ -1,0 +1,116 @@
+[
+  {
+    "model": "stq350",
+    "wall_s": 566.33,
+    "total_prompt_tokens": 796018,
+    "total_output_tokens": 2048,
+    "prefill_aggregate_tok_s": 1405.6,
+    "output_aggregate_tok_s": 3.6,
+    "live_total_median_tok_s": 6.0,
+    "live_total_max_tok_s": 148.0,
+    "per_slot": [
+      {
+        "slot": 1,
+        "prompt_tokens": 199005,
+        "prefill_tps": 1462.0,
+        "toks": 512,
+        "tps": 13.0,
+        "acc": 54,
+        "ttft": 136.2
+      },
+      {
+        "slot": 2,
+        "prompt_tokens": 199005,
+        "prefill_tps": 1438.0,
+        "toks": 512,
+        "tps": 13.2,
+        "acc": 44,
+        "ttft": 275.4
+      },
+      {
+        "slot": 3,
+        "prompt_tokens": 199004,
+        "prefill_tps": 1428.0,
+        "toks": 512,
+        "tps": 12.3,
+        "acc": 42,
+        "ttft": 414.1
+      },
+      {
+        "slot": 4,
+        "prompt_tokens": 199004,
+        "prefill_tps": 1425.0,
+        "toks": 512,
+        "tps": 41.6,
+        "acc": 38,
+        "ttft": 553.9
+      }
+    ],
+    "server_lines": [
+      "[server] slots    slots 4 × up to 716800 ctx, others queue"
+    ],
+    "engine_kv": [
+      "12-24 13:15:35 basalt museglimmer: KV pool: 6.64 GiB for the running slots' logits (106 MiB each at least), rings and cells, 1904184 positions in all (3.7 KiB each)",
+      "12-24 13:15:35 basalt serve: 6849 MiB of VRAM free with everything loaded"
+    ],
+    "ok": 4
+  },
+  {
+    "model": "nvfp4",
+    "wall_s": 343.19,
+    "total_prompt_tokens": 796018,
+    "total_output_tokens": 2048,
+    "prefill_aggregate_tok_s": 2319.5,
+    "output_aggregate_tok_s": 6.0,
+    "live_total_median_tok_s": 11.0,
+    "live_total_max_tok_s": 149.0,
+    "per_slot": [
+      {
+        "slot": 1,
+        "prompt_tokens": 199004,
+        "prefill_tps": 2472.0,
+        "toks": 512,
+        "tps": 21.2,
+        "acc": 33,
+        "ttft": 80.6
+      },
+      {
+        "slot": 2,
+        "prompt_tokens": 199005,
+        "prefill_tps": 2377.0,
+        "toks": 512,
+        "tps": 23.9,
+        "acc": 38,
+        "ttft": 164.6
+      },
+      {
+        "slot": 3,
+        "prompt_tokens": 199004,
+        "prefill_tps": 2388.0,
+        "toks": 512,
+        "tps": 25.0,
+        "acc": 41,
+        "ttft": 248.1
+      },
+      {
+        "slot": 4,
+        "prompt_tokens": 199005,
+        "prefill_tps": 2386.0,
+        "toks": 512,
+        "tps": 42.8,
+        "acc": 37,
+        "ttft": 331.2
+      }
+    ],
+    "server_lines": [
+      "[server] slots    slots 4 × up to 716800 ctx, others queue"
+    ],
+    "engine_kv": [
+      "12-24 13:15:35 basalt museglimmer: KV pool: 6.64 GiB for the running slots' logits (106 MiB each at least), rings and cells, 1904184 positions in all (3.7 KiB each)",
+      "12-24 13:15:35 basalt serve: 6849 MiB of VRAM free with everything loaded",
+      "12-24 13:25:16 basalt museglimmer: KV pool: 3.95 GiB for the running slots' logits (106 MiB each at least), rings and cells, 1131756 positions in all (3.7 KiB each)",
+      "12-24 13:25:16 basalt serve: 4091 MiB of VRAM free with everything loaded"
+    ],
+    "ok": 4
+  }
+]

@@ -1,0 +1,52 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8080/v1  openai+anthropic  stats http://127.0.0.1:8080/
+[server] Muse-Glimmer-1.5-30B-STQ-3.50bpw-Attn4.00  kv=nvfp4 ctx=69632 reserve=256MiB max-running=3 kv-pool=full verify-window=16 temp=1.0 top_p=0.95 top_k=64 vision=gpu0
+[server] engine log: C:\Users\chenhua\.cache\basalt\7c301f3dbfe5e21a\engine.log
+[server] planning weight allocation
+[server] placed   cuda0 13.7GiB 3.2s
+[server] loaded   13.7GiB 3.7s  cuda0=13.7GiB
+[server] slots    slots 3 × 69632 ctx, others queue
+[server] weights  loaded, ctx=69632 images=on
+[server] video    off, no FFmpeg libraries found (tried avformat-63.dll, avformat-62.dll, avformat-61.dll, avformat-60.dll)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] s1 read  pp=12288/32003 2140t/s 6s
+[server] s2 read  pp=20480/32003 2112t/s 10s
+[server] s3 read  pp=20480/32003 2112t/s 10s
+[server] s1 read  pp=24576/32003 2094t/s 12s
+[server] live | s1 tg=1/1024 | total --
+[server] s2 read  pp=2048/32001 2234t/s 17s
+[server] live | s1 tg=11/1024 4.2t/s | total 4t/s
+[server] s3 read  pp=8192/32001 2148t/s 20s
+[server] live | s1 tg=27/1024 8.4t/s | total 8t/s
+[server] s2 read  pp=14336/32001 2103t/s 22s
+[server] live | s1 tg=59/1024 13.6t/s | total 14t/s
+[server] live | s1 tg=66/1024 2.8t/s | total 3t/s
+[server] s2 read  pp=24576/32001 2045t/s 28s
+[server] live | s1 tg=83/1024 12.3t/s | total 12t/s
+[server] s3 read  pp=28672/32001 2023t/s 30s
+[server] live | s1 tg=111/1024 8.3t/s | total 8t/s
+[server] s3 read  pp=8192/32001 2134t/s 35s
+[server] live | s1 tg=116/1024 5.6t/s | s2 tg=16/1024 1.9t/s | total 8t/s
+[server] live | s1 tg=146/1024 7.6t/s | s2 tg=47/1024 27.2t/s | total 35t/s
+[server] s3 read  pp=18432/32001 2073t/s 40s
+[server] live | s1 tg=151/1024 2.9t/s | s2 tg=53/1024 5.9t/s | total 9t/s
+[server] live | s1 tg=157/1024 5.7t/s | s2 tg=60/1024 2.9t/s | total 9t/s
+[server] live | s1 tg=167/1024 5.6t/s | s2 tg=65/1024 1.9t/s | total 8t/s
+[server] s3 read  pp=28672/32001 2018t/s 46s
+[server] live | s1 tg=169/1024 5.3t/s | s2 tg=67/1024 4.4t/s | s3 tg=1/1024 | total --
+[server] live | s1 tg=282/1024 55.6t/s | s2 tg=241/1024 87.7t/s | s3 tg=234/1024 121.8t/s | total 265t/s
+[server] live | s1 tg=396/1024 56.4t/s | s2 tg=352/1024 56.4t/s | s3 tg=382/1024 67.1t/s | total 180t/s
+[server] thinking budget reached (491 tokens), wrapping up
+[server] live | s1 tg=484/1024 46.5t/s | s2 tg=471/1024 61.1t/s | s3 tg=514/1024 71.0t/s | total 179t/s
+[server] thinking budget reached (492 tokens), wrapping up
+[server] thinking budget reached (491 tokens), wrapping up
+[server] live | s1 tg=593/1024 50.8t/s | s2 tg=564/1024 43.1t/s | s3 tg=623/1024 51.3t/s | total 145t/s
+[server] live | s1 tg=704/1024 56.4t/s | s2 tg=692/1024 62.8t/s | s3 tg=789/1024 84.7t/s | total 204t/s
+[server] live | s1 tg=822/1024 57.7t/s | s2 tg=803/1024 54.2t/s | s3 tg=887/1024 48.1t/s | total 160t/s
+[server] live | s1 tg=968/1024 73.2t/s | s2 tg=885/1024 40.8t/s | s3 tg=996/1024 54.5t/s | total 168t/s
+[server] s3 done  pp=32001/0c 15.9s 2008t/s  tg=1024 69.2t/s acc=53% dl=3.2  ttft=47.5s  end=length
+[server] s1 done  pp=32003/0c 15.6s 2053t/s  tg=1024 21.4t/s acc=44% dl=2.8  ttft=15.6s  end=length
+[server] live | s2 tg=1015/1024 64.1t/s | total 64t/s
+[server] s2 done  pp=32001/0c 15.9s 2012t/s  tg=1024 31.0t/s acc=37% dl=2.6  ttft=32.3s  end=length

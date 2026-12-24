@@ -1,0 +1,16 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8080/v1  openai+anthropic  stats http://127.0.0.1:8080/
+[server] Muse-Glimmer-1.5-30B-STQ-3.50bpw-Attn4.00  kv=nvfp4 ctx=69632 reserve=256MiB max-running=1 kv-pool=full verify-window=16 temp=1.0 top_p=0.95 top_k=64 vision=gpu0
+[server] engine log: C:\Users\chenhua\.cache\basalt\7c301f3dbfe5e21a\engine.log
+[server] planning weight allocation
+[server] placed   cuda0 13.7GiB 3.2s
+[server] loaded   13.7GiB 3.5s  cuda0=13.7GiB
+[server] slots    slots 1 × 69632 ctx, others queue
+[server] weights  loaded, ctx=69632 images=on
+[server] video    off, no FFmpeg libraries found (tried avformat-63.dll, avformat-62.dll, avformat-61.dll, avformat-60.dll)
+[server] thinking budget 107 tokens, output cap 256 (answer-room auto)
+[server] s1 read  pp=12288/31982 2142t/s 6s
+[server] s1 read  pp=24576/31982 2096t/s 12s
+[server] live | s1 tg=1/256 | total --
+[server] thinking budget reached (107 tokens), wrapping up
+[server] s1 done  pp=31982/0c 15.5s 2068t/s  tg=183 199.8t/s acc=46% dl=7.4  ttft=15.5s  end=stop

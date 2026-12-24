@@ -1,0 +1,194 @@
+[
+  {
+    "model": "stq350",
+    "slots": 1,
+    "wall_s": 4.3,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 138.5,
+    "live_total_max_tok_s": 148.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 1,
+    "kv": [
+      "[server] loaded   13.7GiB 3.5s  cuda0=13.7GiB",
+      "[server] slots    slots 1 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "stq350",
+    "slots": 2,
+    "wall_s": 7.05,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 156.5,
+    "live_total_max_tok_s": 175.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 2,
+    "kv": [
+      "[server] loaded   13.7GiB 3.7s  cuda0=13.7GiB",
+      "[server] slots    slots 2 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "stq350",
+    "slots": 3,
+    "wall_s": 8.78,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 206.0,
+    "live_total_max_tok_s": 229.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 3,
+    "kv": [
+      "[server] loaded   13.7GiB 3.7s  cuda0=13.7GiB",
+      "[server] slots    slots 3 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "stq350",
+    "slots": 4,
+    "wall_s": 9.42,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 233.0,
+    "live_total_max_tok_s": 299.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 4,
+    "kv": [
+      "[server] loaded   13.7GiB 3.8s  cuda0=13.7GiB",
+      "[server] slots    slots 4 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "stq350",
+    "slots": 5,
+    "wall_s": 10.83,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 295.5,
+    "live_total_max_tok_s": 323.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 5,
+    "kv": [
+      "[server] loaded   13.7GiB 3.9s  cuda0=13.7GiB",
+      "[server] slots    slots 5 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "stq350",
+    "slots": 6,
+    "wall_s": 11.86,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 335.5,
+    "live_total_max_tok_s": 361.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 6,
+    "kv": [
+      "[server] loaded   13.7GiB 3.9s  cuda0=13.7GiB",
+      "[server] slots    slots 6 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "stq350",
+    "slots": 7,
+    "wall_s": 13.78,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 330.0,
+    "live_total_max_tok_s": 368.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 7,
+    "kv": [
+      "[server] loaded   13.7GiB 4.0s  cuda0=13.7GiB",
+      "[server] slots    slots 7 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "stq350",
+    "slots": 8,
+    "wall_s": 14.31,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 362.5,
+    "live_total_max_tok_s": 432.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 8,
+    "kv": [
+      "[server] loaded   13.7GiB 4.0s  cuda0=13.7GiB",
+      "[server] slots    slots 8 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "nvfp4",
+    "slots": 1,
+    "wall_s": 3.86,
+    "total_tokens": 0,
+    "aggregate_tok_s": 0.0,
+    "live_total_median_tok_s": 157.0,
+    "live_total_max_tok_s": 171.0,
+    "slot_decode_tps": [],
+    "slot_acc": [],
+    "slot_completion_tokens": [],
+    "ttft_s": [],
+    "responses_ok": 1,
+    "kv": [
+      "[server] loaded   16.3GiB 4.0s  cuda0=16.3GiB",
+      "[server] slots    slots 1 × up to 1048576 ctx, others queue"
+    ]
+  },
+  {
+    "model": "nvfp4",
+    "slots": 2,
+    "error": "server not ready",
+    "log": "D:\\models\\muse-glimmer-1.5\\logs\\cmp_nvfp4_2.log"
+  },
+  {
+    "model": "nvfp4",
+    "slots": 3,
+    "error": "server not ready",
+    "log": "D:\\models\\muse-glimmer-1.5\\logs\\cmp_nvfp4_3.log"
+  },
+  {
+    "model": "nvfp4",
+    "slots": 4,
+    "error": "server not ready",
+    "log": "D:\\models\\muse-glimmer-1.5\\logs\\cmp_nvfp4_4.log"
+  },
+  {
+    "model": "nvfp4",
+    "slots": 5,
+    "error": "server not ready",
+    "log": "D:\\models\\muse-glimmer-1.5\\logs\\cmp_nvfp4_5.log"
+  },
+  {
+    "model": "nvfp4",
+    "slots": 6,
+    "error": "server not ready",
+    "log": "D:\\models\\muse-glimmer-1.5\\logs\\cmp_nvfp4_6.log"
+  }
+]

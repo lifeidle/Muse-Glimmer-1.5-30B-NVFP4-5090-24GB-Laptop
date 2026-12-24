@@ -1,0 +1,87 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8080/v1  openai+anthropic  stats http://127.0.0.1:8080/
+[server] Muse-Glimmer-1.5-30B-STQ-3.50bpw-Attn4.00  kv=nvfp4 ctx=69632 reserve=256MiB max-running=5 kv-pool=full verify-window=16 temp=1.0 top_p=0.95 top_k=64 vision=gpu0
+[server] engine log: C:\Users\chenhua\.cache\basalt\7c301f3dbfe5e21a\engine.log
+[server] planning weight allocation
+[server] placed   cuda0 13.7GiB 3.2s
+[server] loaded   13.7GiB 3.9s  cuda0=13.7GiB
+[server] slots    slots 5 × 69632 ctx, others queue
+[server] weights  loaded, ctx=69632 images=on
+[server] video    off, no FFmpeg libraries found (tried avformat-63.dll, avformat-62.dll, avformat-61.dll, avformat-60.dll)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] s1 read  pp=12288/32001 2137t/s 6s
+[server] s2 read  pp=20480/32001 2110t/s 10s
+[server] s3 read  pp=20480/32001 2110t/s 10s
+[server] s5 read  pp=20480/32001 2110t/s 10s
+[server] s4 read  pp=20480/32001 2110t/s 10s
+[server] s1 read  pp=24576/32001 2092t/s 12s
+[server] live | s1 tg=1/1024 | total --
+[server] s2 read  pp=2048/32002 2160t/s 17s
+[server] live | s1 tg=20/1024 6.7t/s | total 7t/s
+[server] s5 read  pp=8192/32002 2140t/s 20s
+[server] s2 read  pp=8192/32002 2140t/s 20s
+[server] s3 read  pp=8192/32002 2140t/s 20s
+[server] s2 read  pp=14336/32002 2106t/s 22s
+[server] live | s1 tg=67/1024 14.0t/s | total 14t/s
+[server] live | s1 tg=83/1024 1.9t/s | total 2t/s
+[server] live | s1 tg=90/1024 2.9t/s | total 3t/s
+[server] s2 read  pp=24576/32002 2047t/s 28s
+[server] live | s1 tg=120/1024 13.1t/s | total 13t/s
+[server] s2 read  pp=28672/32002 2024t/s 30s
+[server] s3 read  pp=28672/32002 2024t/s 30s
+[server] s5 read  pp=28672/32002 2024t/s 30s
+[server] live | s1 tg=131/1024 7.8t/s | s2 tg=1/1024 | total --
+[server] live | s1 tg=144/1024 2.0t/s | s2 tg=42/1024 14.1t/s | total 16t/s
+[server] s3 read  pp=8192/32001 2098t/s 36s
+[server] live | s1 tg=147/1024 6.5t/s | s2 tg=63/1024 9.3t/s | total 16t/s
+[server] live | s1 tg=173/1024 7.0t/s | s2 tg=80/1024 3.0t/s | total 10t/s
+[server] s2 read  pp=16384/32001 2057t/s 40s
+[server] s3 read  pp=16384/32001 2057t/s 40s
+[server] s3 read  pp=18432/32001 2040t/s 41s
+[server] live | s1 tg=189/1024 5.2t/s | s2 tg=112/1024 19.9t/s | total 25t/s
+[server] live | s1 tg=208/1024 14.3t/s | s2 tg=134/1024 10.9t/s | total 25t/s
+[server] s3 read  pp=28672/32001 1991t/s 46s
+[server] live | s1 tg=219/1024 7.3t/s | s2 tg=137/1024 9.5t/s | total 17t/s
+[server] s4 read  pp=2048/32003 2198t/s 49s
+[server] live | s1 tg=223/1024 6.4t/s | s2 tg=140/1024 7.7t/s | s3 tg=5/1024 2.9t/s | total 17t/s
+[server] s3 read  pp=4096/32003 2153t/s 51s
+[server] live | s1 tg=234/1024 6.0t/s | s2 tg=155/1024 7.0t/s | s3 tg=61/1024 12.3t/s | total 25t/s
+[server] s4 read  pp=14336/32003 2062t/s 55s
+[server] live | s1 tg=253/1024 6.6t/s | s2 tg=160/1024 6.3t/s | s3 tg=80/1024 8.7t/s | total 22t/s
+[server] live | s1 tg=260/1024 2.7t/s | s2 tg=167/1024 6.1t/s | s3 tg=109/1024 9.6t/s | total 18t/s
+[server] s4 read  pp=24576/32003 2013t/s 60s
+[server] s3 read  pp=24576/32003 2013t/s 61s
+[server] live | s1 tg=262/1024 0.9t/s | s2 tg=182/1024 6.1t/s | s3 tg=116/1024 8.6t/s | total 16t/s
+[server] live | s1 tg=265/1024 5.4t/s | s2 tg=202/1024 6.2t/s | s3 tg=121/1024 7.4t/s | s4 tg=1/1024 | total --
+[server] s5 read  pp=4096/32002 2175t/s 66s
+[server] live | s1 tg=276/1024 3.0t/s | s2 tg=211/1024 5.8t/s | s3 tg=129/1024 6.4t/s | s4 tg=13/1024 3.3t/s | total 18t/s
+[server] live | s1 tg=296/1024 12.2t/s | s2 tg=220/1024 5.8t/s | s3 tg=135/1024 3.9t/s | s4 tg=33/1024 13.5t/s | total 35t/s
+[server] s5 read  pp=14336/32002 2068t/s 71s
+[server] live | s1 tg=310/1024 5.5t/s | s2 tg=240/1024 5.8t/s | s3 tg=149/1024 5.9t/s | s4 tg=53/1024 5.8t/s | total 23t/s
+[server] live | s1 tg=312/1024 0.9t/s | s2 tg=250/1024 5.7t/s | s3 tg=159/1024 5.8t/s | s4 tg=63/1024 5.6t/s | total 18t/s
+[server] s5 read  pp=24576/32002 2014t/s 76s
+[server] live | s1 tg=317/1024 5.1t/s | s2 tg=259/1024 5.7t/s | s3 tg=167/1024 5.6t/s | s4 tg=74/1024 4.8t/s | total 21t/s
+[server] live | s1 tg=322/1024 5.0t/s | s2 tg=271/1024 5.6t/s | s3 tg=179/1024 9.2t/s | s4 tg=88/1024 5.6t/s | total 25t/s
+[server] live | s1 tg=412/1024 42.2t/s | s2 tg=375/1024 50.4t/s | s3 tg=287/1024 54.0t/s | s4 tg=262/1024 86.5t/s | s5 tg=145/1024 73.6t/s | total 307t/s
+[server] live | s1 tg=487/1024 36.6t/s | s2 tg=470/1024 46.1t/s | s3 tg=382/1024 48.2t/s | s4 tg=426/1024 80.1t/s | s5 tg=258/1024 55.4t/s | total 266t/s
+[server] thinking budget reached (492 tokens), wrapping up
+[server] thinking budget reached (491 tokens), wrapping up
+[server] thinking budget reached (492 tokens), wrapping up
+[server] live | s1 tg=567/1024 39.2t/s | s2 tg=552/1024 43.4t/s | s3 tg=456/1024 37.1t/s | s4 tg=515/1024 48.0t/s | s5 tg=336/1024 42.3t/s | total 210t/s
+[server] thinking budget reached (491 tokens), wrapping up
+[server] live | s1 tg=694/1024 64.3t/s | s2 tg=650/1024 47.5t/s | s3 tg=533/1024 38.9t/s | s4 tg=600/1024 43.0t/s | s5 tg=414/1024 37.9t/s | total 232t/s
+[server] thinking budget reached (491 tokens), wrapping up
+[server] live | s1 tg=773/1024 40.4t/s | s2 tg=755/1024 55.8t/s | s3 tg=624/1024 48.4t/s | s4 tg=734/1024 72.8t/s | s5 tg=514/1024 55.4t/s | total 273t/s
+[server] live | s1 tg=851/1024 38.7t/s | s2 tg=823/1024 34.0t/s | s3 tg=758/1024 66.0t/s | s4 tg=815/1024 40.2t/s | s5 tg=602/1024 43.2t/s | total 222t/s
+[server] live | s1 tg=958/1024 53.3t/s | s2 tg=915/1024 46.0t/s | s3 tg=846/1024 43.4t/s | s4 tg=895/1024 39.8t/s | s5 tg=704/1024 50.0t/s | total 233t/s
+[server] s1 done  pp=32001/0c 15.5s 2061t/s  tg=1024 12.5t/s acc=59% dl=2.8  ttft=15.6s  end=length
+[server] live | s2 tg=1014/1024 50.1t/s | s3 tg=938/1024 45.9t/s | s4 tg=995/1024 49.6t/s | s5 tg=799/1024 47.5t/s | total 193t/s
+[server] s2 done  pp=32002/0c 16.0s 2002t/s  tg=1024 15.5t/s acc=60% dl=2.7  ttft=32.3s  end=length
+[server] s4 done  pp=32003/0c 16.2s 1974t/s  tg=1024 30.7t/s acc=71% dl=3.0  ttft=64.7s  end=length
+[server] s3 done  pp=32001/0c 16.1s 1983t/s  tg=1024 20.2t/s acc=59% dl=2.7  ttft=48.4s  end=length
+[server] live | s5 tg=918/1024 59.9t/s | total 60t/s
+[server] s5 done  pp=32002/0c 16.2s 1972t/s  tg=1024 52.1t/s acc=39% dl=2.6  ttft=80.3s  end=length

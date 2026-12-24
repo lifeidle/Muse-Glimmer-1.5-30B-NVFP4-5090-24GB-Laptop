@@ -1,0 +1,10 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8080/v1  openai+anthropic  stats http://127.0.0.1:8080/
+[server] Muse Glimmer 1.5 30B NVFP4  kv=nvfp4 ctx=262144 reserve=256MiB max-running=4 verify-window=16 temp=1.0 top_p=0.95 top_k=64 vision=gpu0
+[server] engine log: C:\Users\chenhua\.cache\basalt\fce2ba4b3a6d801c\engine.log
+[server] planning weight allocation
+[server] placed   cuda0 16.3GiB 5.4s
+[server] loaded   16.3GiB 5.4s  cuda0=16.3GiB
+[server] slots    slots 4 × up to 262144 ctx, others queue
+[server] weights  loaded, ctx=262144 images=on
+[server] video    off, no FFmpeg libraries found (tried avformat-63.dll, avformat-62.dll, avformat-61.dll, avformat-60.dll)

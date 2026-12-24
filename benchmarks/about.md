@@ -16,7 +16,7 @@ Muse Glimmer 1.5 30B 在 RTX 5090 Laptop 24GB 上的实测：NVFP4 vs STQ 3.50bp
 
 **Website:** `https://github.com/lifeidle/Muse-Glimmer-1.5-30B-NVFP4-5090-24GB-Laptop`
 
-## GitHub Topics (applied to the repository)
+## GitHub Topics (20 applied — GitHub's maximum)
 
 | # | Topic | Why it is searched |
 | ---: | --- | --- |
@@ -27,24 +27,21 @@ Muse Glimmer 1.5 30B 在 RTX 5090 Laptop 24GB 上的实测：NVFP4 vs STQ 3.50bp
 | 5 | `24gb-vram` | VRAM constraint |
 | 6 | `nvfp4` | Quantization format |
 | 7 | `stq` | Trellis quantization format |
-| 8 | `pair1` | STQ codebook |
-| 9 | `gguf` | GGUF format |
-| 10 | `iq3-xxs` | Magnitude 3-bit quant |
-| 11 | `basalt` | Inference engine |
-| 12 | `magnitude` | Inference engine / quantizer |
-| 13 | `local-llm` | Broad category |
-| 14 | `llm-benchmark` | Benchmark intent |
-| 15 | `benchmarks` | GitHub topic |
-| 16 | `quantization` | Quantization intent |
-| 17 | `kv-cache` | KV cache sizing |
-| 18 | `speculative-decoding` | DFlash 2 |
-| 19 | `dflash-2` | Drafter name |
-| 20 | `long-context` | 200K / 700K / 1M context |
-| 21 | `concurrency` | Multi-slot serving |
-| 22 | `windows` | OS |
-| 23 | `blackwell` | GPU architecture (sm_120) |
-| 24 | `bf16-kld` | Quality metric |
-| 25 | `open-weights` | Model license category |
+| 8 | `gguf` | GGUF format |
+| 9 | `iq3-xxs` | Magnitude 3-bit quant |
+| 10 | `basalt` | Inference engine |
+| 11 | `magnitude` | Inference engine / quantizer |
+| 12 | `local-llm` | Broad category |
+| 13 | `llm-benchmark` | Benchmark intent |
+| 14 | `quantization` | Quantization intent |
+| 15 | `kv-cache` | KV cache sizing |
+| 16 | `dflash-2` | Drafter name |
+| 17 | `long-context` | 200K / 700K / 1M context |
+| 18 | `concurrency` | Multi-slot serving |
+| 19 | `windows` | OS |
+| 20 | `blackwell` | GPU architecture (sm_120) |
+
+Additional keyword-only tags (kept in prose for code/text search, not as GitHub topics): `pair1`, `speculative-decoding`, `benchmarks`, `bf16-kld`, `open-weights`.
 
 ## Keyword coverage
 

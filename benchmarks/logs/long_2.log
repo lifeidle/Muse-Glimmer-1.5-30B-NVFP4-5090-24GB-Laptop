@@ -1,0 +1,35 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8080/v1  openai+anthropic  stats http://127.0.0.1:8080/
+[server] Muse-Glimmer-1.5-30B-STQ-3.50bpw-Attn4.00  kv=nvfp4 ctx=69632 reserve=256MiB max-running=2 kv-pool=full verify-window=16 temp=1.0 top_p=0.95 top_k=64 vision=gpu0
+[server] engine log: C:\Users\chenhua\.cache\basalt\7c301f3dbfe5e21a\engine.log
+[server] planning weight allocation
+[server] placed   cuda0 13.7GiB 3.2s
+[server] loaded   13.7GiB 3.7s  cuda0=13.7GiB
+[server] slots    slots 2 × 69632 ctx, others queue
+[server] weights  loaded, ctx=69632 images=on
+[server] video    off, no FFmpeg libraries found (tried avformat-63.dll, avformat-62.dll, avformat-61.dll, avformat-60.dll)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] thinking budget 491 tokens, output cap 1024 (answer-room auto)
+[server] s1 read  pp=12288/32001 2142t/s 6s
+[server] s2 read  pp=20480/32001 2115t/s 10s
+[server] s1 read  pp=24576/32001 2098t/s 12s
+[server] live | s1 tg=1/1024 | total --
+[server] s2 read  pp=2048/32001 2196t/s 17s
+[server] live | s1 tg=33/1024 10.0t/s | total 10t/s
+[server] live | s1 tg=63/1024 9.5t/s | total 10t/s
+[server] s2 read  pp=14336/32001 2107t/s 22s
+[server] live | s1 tg=87/1024 15.6t/s | total 16t/s
+[server] live | s1 tg=106/1024 3.8t/s | total 4t/s
+[server] s2 read  pp=24576/32001 2047t/s 28s
+[server] live | s1 tg=115/1024 5.6t/s | total 6t/s
+[server] live | s1 tg=123/1024 3.0t/s | total 3t/s
+[server] live | s1 tg=277/1024 76.2t/s | s2 tg=267/1024 133.7t/s | total 210t/s
+[server] live | s1 tg=456/1024 87.9t/s | s2 tg=423/1024 75.9t/s | total 164t/s
+[server] thinking budget reached (491 tokens), wrapping up
+[server] thinking budget reached (491 tokens), wrapping up
+[server] live | s1 tg=566/1024 51.3t/s | s2 tg=563/1024 66.0t/s | total 117t/s
+[server] live | s1 tg=740/1024 85.5t/s | s2 tg=756/1024 94.6t/s | total 180t/s
+[server] live | s1 tg=862/1024 60.0t/s | s2 tg=905/1024 74.0t/s | total 134t/s
+[server] s2 done  pp=32001/0c 15.9s 2011t/s  tg=1024 86.2t/s acc=55% dl=3.1  ttft=31.6s  end=length
+[server] live | s1 tg=986/1024 61.6t/s | total 62t/s
+[server] s1 done  pp=32001/0c 15.5s 2067t/s  tg=1024 35.1t/s acc=40% dl=2.8  ttft=15.5s  end=length
